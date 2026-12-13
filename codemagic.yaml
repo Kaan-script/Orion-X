@@ -1,0 +1,23 @@
+workflows:
+  unity-ios-unsigned:
+    name: Unity iOS Unsigned Build
+    instance_type: mac_mini_m2
+    max_build_duration: 120
+    environment:
+      groups:
+        - unity_credentials
+      vars:
+        UNITY_BIN: /Applications/Unity/Hub/Editor/2022.3.10f1/Unity.app/Contents/MacOS/Unity
+    scripts:
+      - name: Build Unity iOS Project
+        script: |
+          $UNITY_BIN -batchmode -quit -logFile - -projectPath . -executeMethod BuildScript.BuildIos -buildTarget iOS
+      - name: Build Unsigned IPA
+        script: |
+          cd build/ios
+          xcodebuild -project Unity-iPhone.xcodeproj -scheme Unity-iPhone -configuration Release -sdk iphoneos CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO build
+          mkdir -p Payload
+          cp -r build/Release-iphoneos/*.app Payload/
+          zip -r OrionX_Unsigned.ipa Payload
+    artifacts:
+      - build/ios/OrionX_Unsigned.ipa
