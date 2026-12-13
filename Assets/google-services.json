@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1026020952524",
+    "project_id": "orion-x-2d346",
+    "storage_bucket": "orion-x-2d346.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026020952524:android:704c42f06adc5c8e2e3569",
+        "android_client_info": {
+          "package_name": "com.deneyap.orionx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR48HIdEZM-DDitvr8I0skCUF29-EIDQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

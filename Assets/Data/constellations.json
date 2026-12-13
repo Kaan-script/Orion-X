@@ -1,0 +1,116 @@
+{
+  "constellations": [
+    {
+      "name": "Orion", "nameTR": "Avcı",
+      "starPairs": [
+        {"a": "Betelgeuse", "b": "Bellatrix"},
+        {"a": "Betelgeuse", "b": "Alnilam"},
+        {"a": "Bellatrix",  "b": "Alnilam"},
+        {"a": "Alnilam",    "b": "Alnitak"},
+        {"a": "Alnitak",    "b": "Mintaka"},
+        {"a": "Alnilam",    "b": "Rigel"},
+        {"a": "Alnilam",    "b": "Saiph"}
+      ]
+    },
+    {
+      "name": "Ursa Major", "nameTR": "Büyük Ayı",
+      "starPairs": [
+        {"a": "Dubhe",  "b": "Merak"},
+        {"a": "Merak",  "b": "Phad"},
+        {"a": "Phad",   "b": "Megrez"},
+        {"a": "Megrez", "b": "Alioth"},
+        {"a": "Alioth", "b": "Mizar"},
+        {"a": "Mizar",  "b": "Alkaid"},
+        {"a": "Dubhe",  "b": "Phad"}
+      ]
+    },
+    {
+      "name": "Cassiopeia", "nameTR": "Kassiopeia",
+      "starPairs": [
+        {"a": "Caph",    "b": "Ruchbah"},
+        {"a": "Ruchbah", "b": "Achird"},
+        {"a": "Achird",  "b": "Marfak"}
+      ]
+    },
+    {
+      "name": "Leo", "nameTR": "Aslan",
+      "starPairs": [
+        {"a": "Regulus",  "b": "Eta Leo"},
+        {"a": "Eta Leo",  "b": "Algieba"},
+        {"a": "Algieba",  "b": "Zosma"},
+        {"a": "Zosma",    "b": "Denebola"},
+        {"a": "Regulus",  "b": "Algieba"}
+      ]
+    },
+    {
+      "name": "Scorpius", "nameTR": "Akrep",
+      "starPairs": [
+        {"a": "Antares",  "b": "Dschubba"},
+        {"a": "Antares",  "b": "Tau Sco"},
+        {"a": "Tau Sco",  "b": "Shaula"},
+        {"a": "Shaula",   "b": "Lesath"},
+        {"a": "Antares",  "b": "Graffias"}
+      ]
+    },
+    {
+      "name": "Taurus", "nameTR": "Boğa",
+      "starPairs": [
+        {"a": "Aldebaran", "b": "Elnath"},
+        {"a": "Aldebaran", "b": "Ain"},
+        {"a": "Aldebaran", "b": "Hyadum I"}
+      ]
+    },
+    {
+      "name": "Gemini", "nameTR": "İkizler",
+      "starPairs": [
+        {"a": "Pollux", "b": "Castor"},
+        {"a": "Pollux", "b": "Wasat"},
+        {"a": "Castor", "b": "Tejat"},
+        {"a": "Wasat",  "b": "Alhena"}
+      ]
+    },
+    {
+      "name": "Cygnus", "nameTR": "Kuğu",
+      "starPairs": [
+        {"a": "Deneb",  "b": "Sadr"},
+        {"a": "Sadr",   "b": "Albireo"},
+        {"a": "Sadr",   "b": "Gienah Cyg"},
+        {"a": "Sadr",   "b": "Delta Cyg"}
+      ]
+    },
+    {
+      "name": "Aquila", "nameTR": "Kartal",
+      "starPairs": [
+        {"a": "Altair",  "b": "Tarazed"},
+        {"a": "Altair",  "b": "Alshain"},
+        {"a": "Tarazed", "b": "Theta Aql"},
+        {"a": "Alshain", "b": "Lambda Aql"}
+      ]
+    },
+    {
+      "name": "Virgo", "nameTR": "Başak",
+      "starPairs": [
+        {"a": "Spica",       "b": "Heze"},
+        {"a": "Heze",        "b": "Zaniah"},
+        {"a": "Spica",       "b": "Porrima"},
+        {"a": "Porrima",     "b": "Vindemiatrix"}
+      ]
+    },
+    {
+      "name": "Lyra", "nameTR": "Lir",
+      "starPairs": [
+        {"a": "Vega",    "b": "Sheliak"},
+        {"a": "Sheliak", "b": "Sulafat"},
+        {"a": "Vega",    "b": "Sulafat"}
+      ]
+    },
+    {
+      "name": "Perseus", "nameTR": "Perseus",
+      "starPairs": [
+        {"a": "Mirfak", "b": "Algol"},
+        {"a": "Mirfak", "b": "Atik"},
+        {"a": "Mirfak", "b": "Miram"}
+      ]
+    }
+  ]
+}
